@@ -7,5 +7,6 @@
 ## Manual
 ### [1. Home](Home)
 ### [2. How to setup](how-to-setup)
-### [3. How to use](how-to-use)
-### [4. Use case](use-case)
+### [3. How to build your custom YAMA scanner](how-to-build)
+### [4. How to use YAMA scanner](how-to-use)
+### [5. Use case](use-case)
