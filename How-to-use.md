@@ -3,6 +3,8 @@
 
 The generated YAMA Scanner is a single binary of approximately 1MB and operates without relying on other DLLs, making it compatible with most 64-bit Windows OS.
 
+<div align="left"><img src="https://github.com/t-tani/YAMA-dev/blob/dev/img/yama-scanner-cli.png?raw=true"></div>
+
 ### Points to note during execution
 
 When scanning memory with YAMA Scanner, you cannot inspect some processes unless you run it with administrator privileges. This is because Windows OS security mechanisms do not allow users with standard privileges to read the memory space of some processes. When performing a search, it is recommended to run YAMA Scanner with a user with local administrator privileges.
