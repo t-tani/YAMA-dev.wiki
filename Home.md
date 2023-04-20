@@ -1,4 +1,4 @@
-# Yama wiki
+# YAMA wiki
 
 <div align="left"><img src="https://github.com/t-tani/YAMA-dev/blob/dev/img/yama.png?raw=true" width="128"></div>
 
