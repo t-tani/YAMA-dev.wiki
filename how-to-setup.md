@@ -5,7 +5,7 @@
 - Visual Studio 2022
 - LLVM 14.0
 - CMAKE
-- Ninja build
+- Ninja-Build
 - Git
 - Python3
 
