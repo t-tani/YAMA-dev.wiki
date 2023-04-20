@@ -119,7 +119,7 @@ The recorded event IDs are as follows:
 The following options are available for YAMA Scanner:
 
 -  -h, --help :           shows help message and exits
--  -v, --version :        prints version information and exits
+-  --version :        prints version information and exits
 -  -p, --pid :            PID to scan (required if not using --all)
 -  -a, --all :           Scan all processes (required if not using --pid)
 -  -o, --output :         Specify output directory [default: "./"]
